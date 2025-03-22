@@ -25,18 +25,18 @@ To install dependencies, type `poetry install --no-root`
 type `cp config.sample.json config.json`
 edit `config.json` as follows:
 
-chain: M for Mainnet, T for Testnet  
-node: the url for the node server you will use (ex: http://127.0.0.1:6869/)
-generatoraddress: the address of your node (ex: 3P...) 
-generatoralias: the  of your node (ex: waveslease)
-nodeownerbeneficiaryaddress: the wallet address where the node rewards will be sent 
-pk: the node private key
-claimwavesdaolpdappaddress: the DAPP address of the WAVESDAOLP contract 
-percentagetodistribute: how much percentage to rewards you want to distribute to your leasers (ex: 95) 
-airdrops: add an entry for each tokens (UNIT0, WAVESDAOLP ecc) you want to distribute. For each one of these tokens you will need to specify:
-    assetid: the token asset id 
-    enabled: true = it will be distributed, false = it won't be distributed 
-    decimals: decimals of the token (ex: 8)
+**chain**: M for Mainnet, T for Testnet  
+**node**: the url for the node server you will use (ex: http://127.0.0.1:6869/)  
+**generatoraddress**: the address of your node (ex: 3P...)  
+**generatoralias**: the  of your node (ex: waveslease)  
+**nodeownerbeneficiaryaddress**: the wallet address where the node rewards will be sent  
+**pk**: the node private key  
+**claimwavesdaolpdappaddress**: the DAPP address of the WAVESDAOLP contract   
+**percentagetodistribute**: how much percentage to rewards you want to distribute to your leasers (ex: 95)  
+**airdrops**: add an entry for each tokens (UNIT0, WAVESDAOLP ecc) you want to distribute. For each one of these tokens you will need to specify:  
+    **assetid**: the token asset id  
+    **enabled**: true = it will be distributed, false = it won't be distributed  
+    **decimals**: decimals of the token (ex: 8)  
 
 
 
