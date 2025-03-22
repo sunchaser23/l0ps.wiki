@@ -34,10 +34,10 @@ edit `config.json` as follows:
 **claimwavesdaolpdappaddress**: the DAPP address of the WAVESDAOLP contract   
 **percentagetodistribute**: how much percentage to rewards you want to distribute to your leasers (ex: 95)  
 **airdrops**: add an entry for each tokens (UNIT0, WAVESDAOLP ecc) you want to distribute. For each one of these tokens you will need to specify:  
-    **assetid**: the token asset id  
-    **enabled**: true = it will be distributed, false = it won't be distributed  
-    **decimals**: decimals of the token (ex: 8)  
-
+    assetid: the token asset id  
+    enabled: true = it will be distributed, false = it won't be distributed  
+    decimals: decimals of the token (ex: 8)  
+**database**: specify the database file (ex: wavespayments.db)
 
 
 
