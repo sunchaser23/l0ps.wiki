@@ -1,19 +1,19 @@
-The first script you need to run is block.py for loading and fetching data (fees and leases/unleases) from the blockchain.
+The first script to run is `block.py`, which loads and fetches data (fees, leases, and unleases) from the blockchain.
 
 # First Usage
 
-The first time you use it you should specify as startblock the previous block you received your first lease. So if you received your first lease at block 230000 and want to load 1000 blocks you can run it as 
+On its first use, specify the starting block as the block before the one where you received your first lease. For example, if your first lease was at block 230001, and you want to load 1000 blocks, you can run it as: 
 
-`poetry run python block.py 230000 240000`
+`poetry run python block.py 230000 231000`
 
-This will load and analyse the blocks and add information in the tables waves_blocks and waves_lease.
+This process will load and analyze the blocks, adding information to the waves_blocks and waves_lease tables
 
 # Normal usage
 
-You can run it as:
+You can run the script as:
 
 `poetry run python block.py`
 
-The script will use as lastblock the maximum block saved on table waves_block and will load blocks up to the current height.
+The script will use as lastblock the maximum block saved on table waves_blocks and will load blocks up to the current height. If there are no recors in the table waves_blocks it will start from block 1.
 
   
