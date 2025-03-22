@@ -14,8 +14,9 @@ When you complete the calculation, you can launch [sendpayments.py](send-payment
 
 In this case, you need to insert an entry in the database so the payment is represented as follows:
 
-1. sqllite (databasefile)
-2. insert into waves_payments ( startblock, endblock, minedblock, summary, paymentlock, timestamp) values ( [start block of your payment], [end block of your payment], minedblocks, null, 'N', [payment date])
+1. `sqllite (databasefile)`
+2. `insert into waves_payments ( startblock, endblock, minedblock, summary, paymentlock, timestamp) values ( [start block of your payment], [end block of your payment], minedblocks, null, 'N', [payment date])`
+3. CTRL+D
 
 Example
 
