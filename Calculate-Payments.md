@@ -8,3 +8,4 @@ The script has a dry-run mode; if you specify "Y", the script will simulate the 
 
 Usage: `calculatepayments.py [dryrun: Y|N]`
 
+When you complete the calculation, you can launch [sendpayments.py](send-payments)
