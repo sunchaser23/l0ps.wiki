@@ -14,6 +14,8 @@ You can run the script as:
 
 `poetry run python block.py`
 
-The script will use as lastblock the maximum block saved on table waves_blocks and will load blocks up to the current height. If there are no recors in the table waves_blocks it will start from block 1.
+The script will use as lastblock the maximum block saved on table waves_blocks and will load blocks up to the current height. If there are no records in the table waves_blocks it will start from block 1.
+
+You can now launch [claimwavesdaolp.py](claiming-wavesdaolp)
 
   
