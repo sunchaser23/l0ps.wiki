@@ -12,7 +12,7 @@ When you complete the calculation, you can launch [sendpayments.py](send-payment
 
 # Did you already sent some payments?
 
-In this case, you need to insert an entry in the database so the payment is represented as follows:
+If you already sent some payments you need to represent them in the database with a single entry as follows:
 
 1. `sqllite (databasefile)`
 2. `insert into waves_payments ( startblock, endblock, minedblock, summary, paymentlock, timestamp) values ( [start block of your payment], [end block of your payment], minedblocks, null, 'N', [payment date])`
@@ -20,6 +20,8 @@ In this case, you need to insert an entry in the database so the payment is repr
 
 Example
 
-`insert into waves_payments ( startblock, endblock, minedblocks, summary, paymentlock, timestamp) values ( 1, 3, 100, null, 'N', '2025-03-01 10:00:23');`
+if you made already 3 payments from 100000 to 101000, 101001 to 102000 and 102001 to 103000, you will add this entry:
+
+`insert into waves_payments ( startblock, endblock, minedblocks, summary, paymentlock, timestamp) values ( 100000, 103000, 100, null, 'N', '2025-03-01 10:00:23');`
 
 > Is not important if you don't remember minedblocks or the payment date but startblock and endblock should be correct.
