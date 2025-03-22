@@ -9,3 +9,16 @@ The script has a dry-run mode; if you specify "Y", the script will simulate the 
 Usage: `calculatepayments.py [dryrun: Y|N]`
 
 When you complete the calculation, you can launch [sendpayments.py](send-payments)
+
+# Did you already sent some payments?
+
+In this case, you need to insert an entry in the database so the payment is represented as follows:
+
+1. sqllite (databasefile)
+2. insert into waves_payments ( startblock, endblock, minedblock, summary, paymentlock, timestamp) values ( [start block of your payment], [end block of your payment], minedblocks, null, 'N', [payment date])
+
+Example
+
+`insert into waves_payments ( startblock, endblock, minedblocks, summary, paymentlock, timestamp) values ( 1, 3, 100, null, 'N', '2025-03-01 10:00:23');`
+
+> Is not important if you don't remember minedblocks or the payment date but startblock and endblock should be correct.
