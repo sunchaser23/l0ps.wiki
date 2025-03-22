@@ -10,7 +10,7 @@ Usage: `calculatepayments.py [dryrun: Y|N]`
 
 When you complete the calculation, you can launch [sendpayments.py](send-payments)
 
-# Did you already sent some payments?
+# Already done payments
 
 If you already sent some payments you need to represent them in the database with a single entry as follows:
 
