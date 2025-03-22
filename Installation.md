@@ -26,8 +26,8 @@ type `cp config.sample.json config.json`
 edit `config.json` as follows:
 
 `{`
-    `"waves": {`
-        `"chain" : "T",` 
+    `"waves": {`\\
+        `"chain" : "T",`\\ 
         `"node": "http://127.0.0.1:6869/",`
         `"generatoraddress": "3M....g",`
         `"generatoralias": "",`
