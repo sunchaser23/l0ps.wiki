@@ -39,5 +39,6 @@ edit `config.json` as follows:
 * decimals: decimals of the token (ex: 8)  
 **database**: specify the database file (ex: wavespayments.db)
 
+> Note: config.json it's ignored in .gitignore and will not ends in repository. If you will fork this project be careful to never commit config.json into the repository!
 
 
